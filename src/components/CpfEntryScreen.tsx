@@ -82,8 +82,8 @@ const CpfEntryScreen: React.FC<CpfEntryScreenProps> = ({ onClose, onSubmit }) =>
         <div className="mb-8 mt-4">
           <div className="flex flex-col items-center justify-center">
             <img 
-              src="/logo-totalpass-new.png" 
-              alt="TotalPass Logo"
+              src="/claro-logo.png" 
+              alt="Claro Logo"
               className="w-48 h-auto object-contain mb-3"
             />
             {/* Powered by Starbem */}

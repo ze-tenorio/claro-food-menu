@@ -385,7 +385,7 @@ const GeneratedMenuScreen: React.FC<GeneratedMenuScreenProps> = ({
 
           {/* Nutritionist Info - sempre exibir */}
           {hasApiData && (
-          <div className="bg-green-50 border border-green-200 rounded-lg p-5 mb-6">
+          <div className="bg-red-50 border border-red-200 rounded-lg p-5 mb-6">
             <p className="text-gray-700 text-sm leading-relaxed text-center">
               A partir do plano <strong>TP3</strong> é possível fazer um acompanhamento com um profissional de nutrição da <strong>Starbem</strong> para te ajudar a alcançar seus objetivos de forma personalizada e eficaz.
             </p>

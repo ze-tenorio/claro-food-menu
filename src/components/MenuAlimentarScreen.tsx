@@ -21,12 +21,12 @@ const MenuAlimentarScreen: React.FC<MenuAlimentarScreenProps> = ({
       {/* Main Content */}
       <div className="flex-1 overflow-y-auto">
         <div className="flex flex-col items-center px-6 py-8 pb-12">
-        {/* TotalPass Logo */}
+        {/* Claro Logo */}
         <div className="mb-8 mt-8">
           <div className="flex flex-col items-center justify-center">
             <img 
-              src="/logo-totalpass-new.png" 
-              alt="TotalPass Logo"
+              src="/claro-logo.png" 
+              alt="Claro Logo"
               className="w-64 h-auto object-contain mb-3"
             />
             {/* Powered by Starbem */}
